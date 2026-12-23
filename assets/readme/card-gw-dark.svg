@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="156" viewBox="0 0 460 156" role="img" aria-labelledby="prof-card-gw-d-title prof-card-gw-d-desc">
+  <title id="prof-card-gw-d-title">02 studio-gateway-vercel</title>
+  <desc id="prof-card-gw-d-desc">Scheda scura del repository privato studio-gateway-vercel con miniatura faro Ottone a cerchi concentrici animati.</desc>
+  <defs>
+    <clipPath id="prof-card-gw-d-clip">
+      <rect x="0.5" y="0.5" width="459" height="155" rx="16"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .prof-card-gw-d-kicker {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      fill: #C5A059;
+    }
+    .prof-card-gw-d-title {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      fill: #FDFBF7;
+    }
+    .prof-card-gw-d-body {
+      font-family: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      fill: #D6CFC4;
+    }
+    .prof-card-gw-d-meta {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #B5ACA0;
+    }
+    .prof-card-gw-d-ripple {
+      transform-origin: 0 0;
+    }
+    @keyframes profGwDRipple {
+      0% { transform: scale(0.72); opacity: 0.72; }
+      50% { transform: scale(1.16); opacity: 0.28; }
+      100% { transform: scale(0.72); opacity: 0.72; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .prof-card-gw-d-r1 {
+        animation: profGwDRipple 4.4s ease-in-out infinite;
+      }
+      .prof-card-gw-d-r2 {
+        animation: profGwDRipple 4.4s ease-in-out 2.2s infinite;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .prof-card-gw-d-r1,
+      .prof-card-gw-d-r2 {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#prof-card-gw-d-clip)">
+    <rect x="0" y="0" width="460" height="156" fill="#211D19"/>
+    <rect x="310" y="0" width="150" height="156" fill="#2B2520"/>
+    <line x1="310" y1="0" x2="310" y2="156" stroke="#362F29" stroke-width="1"/>
+
+    <!-- Beacon ripple miniature -->
+    <g transform="translate(385 78)">
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#C5A059" stroke-width="0.9" stroke-opacity="0.28"/>
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#C5A059" stroke-width="1" stroke-opacity="0.42"/>
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#C5A059" stroke-width="1.3" opacity="0.58" class="prof-card-gw-d-ripple prof-card-gw-d-r1"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.46" class="prof-card-gw-d-ripple prof-card-gw-d-r2"/>
+      <line x1="0" y1="14" x2="0" y2="30" stroke="#C5A059" stroke-width="1.4"/>
+      <line x1="-10" y1="30" x2="10" y2="30" stroke="#C5A059" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="11" fill="#211D19" stroke="#C5A059" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="4.5" fill="#C5A059"/>
+    </g>
+
+    <!-- Left Content -->
+    <circle cx="29" cy="28" r="3.5" fill="#C5A059"/>
+    <text x="39" y="32" class="prof-card-gw-d-kicker">02 · PRIVATO</text>
+
+    <text x="25" y="61" class="prof-card-gw-d-title">studio-gateway-vercel</text>
+
+    <text x="25" y="86" class="prof-card-gw-d-body">Gateway di accesso remoto</text>
+    <text x="25" y="105" class="prof-card-gw-d-body">con gate PIN e limiti di richiesta.</text>
+
+    <text x="25" y="133" class="prof-card-gw-d-meta">Node.js · Serverless · WAF</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="459" height="155" rx="16" fill="none" stroke="#362F29" stroke-width="1"/>
+</svg>

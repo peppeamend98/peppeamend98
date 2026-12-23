@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="156" viewBox="0 0 460 156" role="img" aria-labelledby="prof-card-orch-l-title prof-card-orch-l-desc">
+  <title id="prof-card-orch-l-title">01 colab-orchestrator</title>
+  <desc id="prof-card-orch-l-desc">Scheda chiara del repository privato colab-orchestrator con miniatura Brucoli e anello orbitante lento.</desc>
+  <defs>
+    <clipPath id="prof-card-orch-l-clip">
+      <rect x="0.5" y="0.5" width="459" height="155" rx="16"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .prof-card-orch-l-kicker {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      fill: #346B71;
+    }
+    .prof-card-orch-l-title {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      fill: #030202;
+    }
+    .prof-card-orch-l-body {
+      font-family: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      fill: #4A4540;
+    }
+    .prof-card-orch-l-meta {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #59524B;
+    }
+    .prof-card-orch-l-orbit {
+      transform-origin: 0 0;
+    }
+    @keyframes profOrchLSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .prof-card-orch-l-orbit {
+        animation: profOrchLSpin 36s linear infinite;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .prof-card-orch-l-orbit {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#prof-card-orch-l-clip)">
+    <rect x="0" y="0" width="460" height="156" fill="#F3EFE6"/>
+    <rect x="310" y="0" width="150" height="156" fill="#EAE3D5"/>
+    <line x1="310" y1="0" x2="310" y2="156" stroke="#D7CEC0" stroke-width="1"/>
+
+    <!-- Orbiting Brucoli miniature -->
+    <g transform="translate(385 78)">
+      <circle cx="0" cy="0" r="48" fill="none" stroke="#346B71" stroke-width="0.9" stroke-opacity="0.35"/>
+      <g transform="rotate(-22)">
+        <ellipse cx="0" cy="0" rx="50" ry="19" fill="none" stroke="#346B71" stroke-width="1" stroke-opacity="0.58"/>
+      </g>
+      <g class="prof-card-orch-l-orbit">
+        <circle cx="0" cy="0" r="38" fill="none" stroke="#346B71" stroke-width="1.2" stroke-dasharray="28 14"/>
+        <circle cx="38" cy="0" r="4.5" fill="#346B71"/>
+        <circle cx="-38" cy="0" r="3" fill="#7E5E24"/>
+      </g>
+      <circle cx="0" cy="0" r="16" fill="#F3EFE6" stroke="#346B71" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="5.5" fill="#7E5E24"/>
+    </g>
+
+    <!-- Left Content -->
+    <circle cx="29" cy="28" r="3.5" fill="#346B71"/>
+    <text x="39" y="32" class="prof-card-orch-l-kicker">01 · PRIVATO</text>
+
+    <text x="25" y="61" class="prof-card-orch-l-title">colab-orchestrator</text>
+
+    <text x="25" y="86" class="prof-card-orch-l-body">Orchestrazione runtime GPU</text>
+    <text x="25" y="105" class="prof-card-orch-l-body">con controllo sessioni e costi.</text>
+
+    <text x="25" y="133" class="prof-card-orch-l-meta">Python · Colab · FastAPI</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="459" height="155" rx="16" fill="none" stroke="#D7CEC0" stroke-width="1"/>
+</svg>

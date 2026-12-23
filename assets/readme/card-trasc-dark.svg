@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="156" viewBox="0 0 460 156" role="img" aria-labelledby="prof-card-trasc-d-title prof-card-trasc-d-desc">
+  <title id="prof-card-trasc-d-title">03 trascrittore-audio</title>
+  <desc id="prof-card-trasc-d-desc">Scheda scura del repository privato trascrittore-audio con cinque barre acustiche Terracotta in respiro lento.</desc>
+  <defs>
+    <clipPath id="prof-card-trasc-d-clip">
+      <rect x="0.5" y="0.5" width="459" height="155" rx="16"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .prof-card-trasc-d-kicker {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      fill: #DE9682;
+    }
+    .prof-card-trasc-d-title {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      fill: #FDFBF7;
+    }
+    .prof-card-trasc-d-body {
+      font-family: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      fill: #D6CFC4;
+    }
+    .prof-card-trasc-d-meta {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #B5ACA0;
+    }
+    .prof-card-trasc-d-bar {
+      transform-origin: 0 0;
+    }
+    @keyframes profTrascDBreathe {
+      0%, 100% { transform: scaleY(0.82); }
+      50% { transform: scaleY(1.12); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .prof-card-trasc-d-b1 { animation: profTrascDBreathe 3.4s ease-in-out infinite; }
+      .prof-card-trasc-d-b2 { animation: profTrascDBreathe 3.9s ease-in-out 0.4s infinite; }
+      .prof-card-trasc-d-b3 { animation: profTrascDBreathe 3.1s ease-in-out 0.8s infinite; }
+      .prof-card-trasc-d-b4 { animation: profTrascDBreathe 4.2s ease-in-out 0.2s infinite; }
+      .prof-card-trasc-d-b5 { animation: profTrascDBreathe 3.6s ease-in-out 0.6s infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .prof-card-trasc-d-bar {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#prof-card-trasc-d-clip)">
+    <rect x="0" y="0" width="460" height="156" fill="#211D19"/>
+    <rect x="310" y="0" width="150" height="156" fill="#2B2520"/>
+    <line x1="310" y1="0" x2="310" y2="156" stroke="#362F29" stroke-width="1"/>
+
+    <!-- Acoustic bars miniature -->
+    <g transform="translate(385 78)">
+      <line x1="-50" y1="0" x2="50" y2="0" stroke="#DE9682" stroke-width="0.9" stroke-dasharray="2 4" stroke-opacity="0.45"/>
+      <g transform="translate(-32 0)"><rect x="-4" y="-14" width="8" height="28" rx="4" fill="#DE9682" opacity="0.72" class="prof-card-trasc-d-bar prof-card-trasc-d-b1"/></g>
+      <g transform="translate(-16 0)"><rect x="-4" y="-26" width="8" height="52" rx="4" fill="#DE9682" opacity="0.88" class="prof-card-trasc-d-bar prof-card-trasc-d-b2"/></g>
+      <g transform="translate(0 0)"><rect x="-4" y="-34" width="8" height="68" rx="4" fill="#DE9682" class="prof-card-trasc-d-bar prof-card-trasc-d-b3"/></g>
+      <g transform="translate(16 0)"><rect x="-4" y="-22" width="8" height="44" rx="4" fill="#DE9682" opacity="0.84" class="prof-card-trasc-d-bar prof-card-trasc-d-b4"/></g>
+      <g transform="translate(32 0)"><rect x="-4" y="-12" width="8" height="24" rx="4" fill="#DE9682" opacity="0.68" class="prof-card-trasc-d-bar prof-card-trasc-d-b5"/></g>
+    </g>
+
+    <!-- Left Content -->
+    <circle cx="29" cy="28" r="3.5" fill="#DE9682"/>
+    <text x="39" y="32" class="prof-card-trasc-d-kicker">03 · PRIVATO</text>
+
+    <text x="25" y="61" class="prof-card-trasc-d-title">trascrittore-audio</text>
+
+    <text x="25" y="86" class="prof-card-trasc-d-body">Trascrizione e sintesi audio</text>
+    <text x="25" y="105" class="prof-card-trasc-d-body">con export strutturato multi-formato.</text>
+
+    <text x="25" y="133" class="prof-card-trasc-d-meta">Python · Audio · Export</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="459" height="155" rx="16" fill="none" stroke="#362F29" stroke-width="1"/>
+</svg>

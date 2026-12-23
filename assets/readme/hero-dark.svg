@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="prof-hero-d-title prof-hero-d-desc">
+  <title id="prof-hero-d-title">peppeamend98 — Collezione d'Atelier</title>
+  <desc id="prof-hero-d-desc">Banner scuro editoriale con titolo peppeamend98, sottotitolo sui sistemi locali e automazioni AI e un astrolabio minimo animato lentamente sul pannello destro.</desc>
+  <defs>
+    <clipPath id="prof-hero-d-clip">
+      <rect x="0.5" y="0.5" width="959" height="279" rx="20"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .prof-hero-d-eyebrow {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      fill: #C5A059;
+    }
+    .prof-hero-d-heading {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      fill: #FDFBF7;
+    }
+    .prof-hero-d-subtitle {
+      font-family: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      fill: #D6CFC4;
+    }
+    .prof-hero-d-meta {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #B5ACA0;
+    }
+    .prof-hero-d-coord {
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.6px;
+      fill: #B5ACA0;
+    }
+    .prof-hero-d-spin {
+      transform-origin: 0 0;
+    }
+    .prof-hero-d-spin-rev {
+      transform-origin: 0 0;
+    }
+    @keyframes profHeroDOrbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes profHeroDOrbitRev {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .prof-hero-d-spin {
+        animation: profHeroDOrbit 44s linear infinite;
+      }
+      .prof-hero-d-spin-rev {
+        animation: profHeroDOrbitRev 72s linear infinite;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .prof-hero-d-spin,
+      .prof-hero-d-spin-rev {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#prof-hero-d-clip)">
+    <rect x="0" y="0" width="960" height="280" fill="#211D19"/>
+    <rect x="640" y="0" width="320" height="280" fill="#2B2520"/>
+    <line x1="640" y1="0" x2="640" y2="280" stroke="#362F29" stroke-width="1"/>
+
+    <!-- Minimalist Astrolabe -->
+    <g transform="translate(800 132)">
+      <circle cx="0" cy="0" r="98" fill="none" stroke="#362F29" stroke-width="1"/>
+      <circle cx="0" cy="0" r="80" fill="none" stroke="#B5ACA0" stroke-width="0.9" stroke-opacity="0.48"/>
+      <line x1="-108" y1="0" x2="-34" y2="0" stroke="#B5ACA0" stroke-width="0.8" stroke-opacity="0.4"/>
+      <line x1="34" y1="0" x2="108" y2="0" stroke="#B5ACA0" stroke-width="0.8" stroke-opacity="0.4"/>
+      <line x1="0" y1="-108" x2="0" y2="-34" stroke="#B5ACA0" stroke-width="0.8" stroke-opacity="0.4"/>
+      <line x1="0" y1="34" x2="0" y2="108" stroke="#B5ACA0" stroke-width="0.8" stroke-opacity="0.4"/>
+
+      <!-- Outer graduated ring rotating slowly -->
+      <g class="prof-hero-d-spin-rev">
+        <circle cx="0" cy="0" r="90" fill="none" stroke="#C5A059" stroke-width="1" stroke-dasharray="2 10" stroke-opacity="0.72"/>
+        <line x1="0" y1="-84" x2="0" y2="-75" stroke="#C5A059" stroke-width="1.2"/>
+        <line x1="84" y1="0" x2="75" y2="0" stroke="#C5A059" stroke-width="1.2"/>
+        <line x1="0" y1="84" x2="0" y2="75" stroke="#C5A059" stroke-width="1.2"/>
+        <line x1="-84" y1="0" x2="-75" y2="0" stroke="#C5A059" stroke-width="1.2"/>
+      </g>
+
+      <!-- Tilted meridian ellipse -->
+      <g transform="rotate(-24)">
+        <ellipse cx="0" cy="0" rx="80" ry="28" fill="none" stroke="#C5A059" stroke-width="1.1" stroke-opacity="0.65"/>
+      </g>
+
+      <!-- Slowly orbiting satellite node -->
+      <g class="prof-hero-d-spin">
+        <circle cx="0" cy="0" r="56" fill="none" stroke="#C5A059" stroke-width="1.1" stroke-dasharray="40 16"/>
+        <circle cx="56" cy="0" r="4.5" fill="#C5A059"/>
+        <circle cx="-56" cy="0" r="3" fill="#86C3C8"/>
+      </g>
+
+      <!-- Static inner disk and four-point compass star -->
+      <circle cx="0" cy="0" r="28" fill="#211D19" stroke="#C5A059" stroke-width="1.2"/>
+      <polygon points="0,-16 4,-4 16,0 4,4 0,16 -4,4 -16,0 -4,-4" fill="#C5A059"/>
+      <circle cx="0" cy="0" r="3" fill="#161412"/>
+    </g>
+
+    <text x="800" y="256" text-anchor="middle" class="prof-hero-d-coord">37°14&#8242; N · 15°13&#8242; E</text>
+
+    <!-- Left Content -->
+    <circle cx="48" cy="52" r="3.5" fill="#C5A059"/>
+    <text x="60" y="56" class="prof-hero-d-eyebrow">COLLEZIONE D&#8217;ATELIER · @peppeamend98</text>
+    <rect x="44" y="70" width="36" height="2" rx="1" fill="#C5A059"/>
+
+    <text x="45" y="122" class="prof-hero-d-heading">peppeamend98</text>
+
+    <text x="44" y="158" class="prof-hero-d-subtitle">Sistemi locali, automazioni AI e strumenti digitali</text>
+    <text x="44" y="182" class="prof-hero-d-subtitle">progettati con misura ad Augusta.</text>
+
+    <line x1="44" y1="208" x2="592" y2="208" stroke="#362F29" stroke-width="1"/>
+
+    <text x="44" y="236" class="prof-hero-d-meta">Augusta · Siracusa — Python · Node.js · Android</text>
+
+    <!-- Four mineral system markers -->
+    <circle cx="546" cy="232" r="4" fill="#86C3C8"/>
+    <circle cx="560" cy="232" r="4" fill="#C5A059"/>
+    <circle cx="574" cy="232" r="4" fill="#DE9682"/>
+    <circle cx="588" cy="232" r="4" fill="#8CBAA0"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="279" rx="20" fill="none" stroke="#362F29" stroke-width="1"/>
+</svg>

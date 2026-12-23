@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="28" viewBox="0 0 100 28" role="img" aria-labelledby="prof-badge-node-d-title prof-badge-node-d-desc">
+  <title id="prof-badge-node-d-title">Node.js</title>
+  <desc id="prof-badge-node-d-desc">Badge minerale scuro per Node.js.</desc>
+  <rect x="0.5" y="0.5" width="99" height="27" rx="13.5" fill="#211D19" stroke="#362F29" stroke-width="1"/>
+  <circle cx="18" cy="14" r="3.5" fill="#C5A059"/>
+  <text x="29" y="18" font-family="ui-monospace, &quot;SF Mono&quot;, &quot;Cascadia Mono&quot;, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.2" fill="#FDFBF7">Node.js</text>
+</svg>
